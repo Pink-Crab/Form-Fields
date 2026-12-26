@@ -5,6 +5,7 @@
     "keywords": [],
     "homepage": "https://pinkcrab.co.uk",
     "license": "MIT",
+    "abandoned": "pinkcrab/form-components",
     "authors": [{
         "name": "Glynn Quelch",
         "email": "glynn.quelch@pinkcrab.co.uk",
