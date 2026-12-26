@@ -1,5 +1,11 @@
 # PinkCrab Form Fields #
 
+> **This package is no longer maintained.** It has been replaced by [Perique Form Components](https://github.com/Pink-Crab/Perique-Form-Components), see the [docs](https://perique.info/module/Form_Components/).
+>
+> ```bash
+> composer require pinkcrab/form-components
+> ```
+
 ![alt text](https://img.shields.io/badge/Current_Version-0.1.8-yellow.svg?style=flat " ") 
 [![Open Source Love](https://badges.frapsoft.com/os/mit/mit.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
 ![](https://github.com/Pink-Crab/Form-Fields/actions/workflows/php.yaml/badge.svg " ")
